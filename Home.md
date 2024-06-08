@@ -1,4 +1,4 @@
-### Lore
-### Settings
-### NPCs
-### Homebrew/Adaptation
+# Lore
+# Settings
+# NPCs
+# Homebrew/Adaptation
