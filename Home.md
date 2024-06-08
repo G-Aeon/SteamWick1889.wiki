@@ -1,1 +1,4 @@
-Welcome to the SteamWick1889 wiki!
+### Lore
+### Settings
+### NPCs
+### Homebrew/Adaptation
